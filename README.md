@@ -1,6 +1,6 @@
-# BBW Upload Storage
+# BBW Upload Storage PaaS
 
-Ein modulares Datei-Upload- und Speichersystem mit Spring Boot Backend und React Frontend.
+Ein modulares Datei-Upload-PaaS und Speichersystem mit Spring Boot Backend und React Frontend.
 
 ## Projektübersicht
 
@@ -216,7 +216,7 @@ cd bbw-upload-storage-paas
 
 ## Lizenz
 
-Projekt der BBW (Berufsschule Baden-Wettingen)
+Projekt der BBW (Berufsbildungsschule Winterthur)
 
 ## Fragen?
 
