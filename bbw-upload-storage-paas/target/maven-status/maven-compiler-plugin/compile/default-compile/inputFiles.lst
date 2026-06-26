@@ -1,0 +1,9 @@
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/BbwUploadStorageApplication.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/config/OpenApiConfig.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/config/StorageProperties.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/controller/FileController.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/model/FileInfo.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/security/ApiKeyAuthFilter.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/security/ApiKeyInitializer.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/security/ApiKeyStore.java
+/Users/rinaldolanza/Desktop/bbw-upload-storage/bbw-upload-storage-paas/src/main/java/ch/bbw/bbwuploadstorage/service/StorageService.java

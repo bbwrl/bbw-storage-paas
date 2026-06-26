@@ -1,0 +1,9 @@
+ch/bbw/bbwuploadstorage/security/ApiKeyInitializer.class
+ch/bbw/bbwuploadstorage/controller/FileController.class
+ch/bbw/bbwuploadstorage/service/StorageService.class
+ch/bbw/bbwuploadstorage/BbwUploadStorageApplication.class
+ch/bbw/bbwuploadstorage/model/FileInfo.class
+ch/bbw/bbwuploadstorage/config/OpenApiConfig.class
+ch/bbw/bbwuploadstorage/security/ApiKeyAuthFilter.class
+ch/bbw/bbwuploadstorage/config/StorageProperties.class
+ch/bbw/bbwuploadstorage/security/ApiKeyStore.class
